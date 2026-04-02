@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY WALLPAPER GALLERY TASK1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <h1>
+        <strong>GALLERY</strong> 
+    </h1>
+                <input type="search" class="search" placeholder="search,text,files,documents">
+    <select >
+        <option aria-placeholder="menu"><em><strong>Settings</strong></em></option>
+        <option value="2">open internet</option>
+        <option value="3">Edit</option>
+    </select>
+    
+    <div class="Gallery">
+    
+    <img src="A.jpeg" height="200em"width="200em" alt="img1" class="CSM">
+    
+    <img src="B.jpeg" height="200em"width="200em" alt="img2" class="CSM">
+
+    <img src="C.jpeg" height="200em" width="200em" alt="img3" class="CSM">
+
+    <img src="D.jpeg"height="200em" width="200em" alt="img4" class="CSM">
+    <img src="E.jpeg" height="200em" width="200em" alt="img5" class="CSM">
+
+
+    <img src="F.jpeg" height="200em" width="200em" alt="img6" class="CSM">
+
+
+
+
+    <img src="G.jpeg" height="200em" width="200em" alt="img7" class="CSM">
+
+
+    <img src="H.jpeg" height="200em" width="200em" alt="img8" class="CSM">
+
+
+    <img src="I.jpeg" height="200em" width="200em" alt="img9" class="CSM">
+
+
+     <img src="J.jpeg" height="200em"width="200em" alt="img10" class="CSM">
+
+    <img src="K.jpeg" height="200em"width="200em" alt="img11" class="CSM">
+
+
+     <img src="L.jpeg"height="200em"width="200em" alt="img12" class="CSM">
+
+    <img src="M.jpeg"height="200em"width="200em" alt="img13"class="CSM">
+    
+
+    
+    </div>
+    <div class="lightbox" id="lightboxs">
+        <span class="close">X</span>
+ 
+
+    </div>
+    <script src="script.js"></script>
+           <button class="prev">prev</button>
+        <button class="next">next</button>
+        <script>
+
+let images=[
+"img1.jpg",
+"img2.jpg",
+"img3.jpg",
+"img4.jpg"
+];
+
+let currentIndex=0;
+
+function openLightbox(index){
+currentIndex=index;
+document.getElementById("lightbox").style.display="flex";
+document.getElementById("lightbox-img").src=images[currentIndex];
+}
+
+function nextImage(){
+currentIndex++;
+if(currentIndex>=images.length){
+currentIndex=0;
+}
+document.getElementById("lightbox-img").src=images[currentIndex];
+}
+
+function prevImage(){
+currentIndex--;
+if(currentIndex<0){
+currentIndex=images.length-1;
+}
+document.getElementById("lightbox-img").src=images[currentIndex];
+}
+
+</script>
+    
+    
+</body>
+</html>
